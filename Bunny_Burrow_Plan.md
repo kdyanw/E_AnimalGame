@@ -280,6 +280,7 @@ Phase 7 → Competitor AI (Level 3)
 Phase 8 → Enemy + Power Treats (Levels 4 & 5)
 Phase 9 → Animal selection screen
 Phase 10 → Sound, art, portals, polish
+Phase 11 → Animation
 ```
 
 ---
