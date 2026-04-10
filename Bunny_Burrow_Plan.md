@@ -292,3 +292,4 @@ The whiteboard captured this idea but flagged it as lower priority — and for g
 ---
 
 *Built with 🥕 for Evie and team. Good luck — Bunny Burrow is going to be adorable.*
+Thank you Dr. Evert and Class!
